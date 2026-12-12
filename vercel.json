@@ -78,6 +78,11 @@
   ],
   "redirects": [
     {
+      "source": "/nuvion",
+      "destination": "https://claude.ai/artifact/NcaT24gQhJWgvYtzzmMAgA",
+      "permanent": false
+    },
+    {
       "source": "/download/seeker",
       "destination": "https://github.com/seedless-labs/seedless-labs-landing/releases/download/clockin-1.0.4/seedless-1.0.4-seeker.apk",
       "permanent": false
