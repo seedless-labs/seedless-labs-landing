@@ -62,6 +62,8 @@
     .nv-mflow b { display:block; font-family:var(--display); font-size:18px; }
     .nv-mflow span { font-size:14px; }
     @media (max-width:640px){ .nv-fig { display:none; } .nv-mflow { display:grid; } }
+    .try { margin-top: 28px; border-radius: 20px; overflow: hidden; border: 1px solid rgba(0,0,0,.08); background: #fff; }
+    .try iframe { display: block; width: 100%; height: 980px; border: 0; }
   </style>
 </head>
 <body>
@@ -198,12 +200,21 @@
     </div>
   </section>
 
+  <section id="demo" class="how">
+    <div class="wrap">
+      <p class="eyebrow">try it</p>
+      <h2 class="display h2">run the live demo. you spend nothing.</h2>
+      <p class="sub" style="max-width:720px">press run. an agent gets a $0.10 allowance, $0.05 a payment, for 15 minutes. it pays, the seller gets naira in seconds, then it tries to overspend and solana refuses. real mainnet transactions.</p>
+      <div class="try"><iframe src="https://seedless-judge.vercel.app" title="seedless agent allowance, live demo" allow="microphone" loading="lazy"></iframe></div>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
       <p class="eyebrow">under the hood</p>
       <h2 class="display h2">what's real today.</h2>
       <ul class="facts">
-        <li><b>the demo works now.</b> an agent gets a capped allowance with Face ID, pays, the seller gets naira in seconds, and its overspend fails onchain. solana mainnet, no mocks. <a href="/dev3pack">run it yourself</a>.</li>
+        <li><b>the demo works now.</b> an agent gets a capped allowance with Face ID, pays, the seller gets naira in seconds, and its overspend fails onchain. solana mainnet, no mocks. <a href="#demo">run it yourself</a>.</li>
         <li>caps are enforced by the lazorkit program <code>LazorjRFNavitUaBu5m3WaNPjU1maipvSW2rZfAFAKi</code>, not by our server.</li>
         <li>non-custodial: agent wallets belong to the business's passkey. seedless never holds funds and has no key that can move them.</li>
         <li>the seedless app is live on the app store and google play, with payouts to local banks in seconds.</li>
@@ -236,7 +247,7 @@
         </div>
         <div class="nv-cta">
           <a class="btn btn-blue" href="https://x.com/francis_codex" target="_blank" rel="noopener">talk to francis on x</a>
-          <a class="btn btn-ghost" href="/dev3pack">try the live demo</a>
+          <a class="btn btn-ghost" href="#demo">try the live demo</a>
         </div>
       </div>
     </div>
@@ -251,7 +262,7 @@
           <p style="color:var(--slate);margin-top:12px;max-width:260px">the money app for people who get paid in dollars.</p>
         </div>
         <div><h4>product</h4><ul><li><a href="/how-it-works">how it works</a></li><li><a href="/features">what you can do</a></li><li><a href="/fees">fees</a></li><li><a href="/faq">faq</a></li><li><a href="/demo">demo</a></li><li><a href="/download">download</a></li></ul></div>
-        <div><h4>build</h4><ul><li><a href="/developers">developers</a></li><li><a href="/technical">how it's built</a></li><li><a href="/dev3pack">agent allowance</a></li><li><a href="https://github.com/seedless-labs" target="_blank" rel="noopener">github</a></li></ul></div>
+        <div><h4>build</h4><ul><li><a href="/developers">developers</a></li><li><a href="/technical">how it's built</a></li><li><a href="https://github.com/seedless-labs" target="_blank" rel="noopener">github</a></li></ul></div>
         <div><h4>legal</h4><ul><li><a href="/terms">terms</a></li><li><a href="/privacy">privacy</a></li><li><a href="/security">security</a></li></ul></div>
       </div>
       <div class="fine"><span>© 2026 Seedless Labs, Inc. &amp; Seedless Labs Limited</span><span>seedless is a financial technology app, not a bank.</span></div>
