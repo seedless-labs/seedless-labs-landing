@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>private balance | seedless</title>
+  <meta name="description" content="get paid by clients on bnb chain without showing them what you hold, then pay yourself a salary to your bank." />
+  <link rel="canonical" href="https://www.seedlesslabs.xyz/private-balance" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#00AEFF" />
+  <meta property="og:site_name" content="seedless" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.seedlesslabs.xyz/private-balance" />
+  <meta property="og:title" content="seedless private balance" />
+  <meta property="og:description" content="get paid by clients on bnb chain without showing them what you hold, then pay yourself a salary to your bank." />
+  <meta property="og:image" content="https://www.seedlesslabs.xyz/assets/og.png?v=20261016" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@seedlesslabs" />
+  <meta name="twitter:title" content="seedless private balance" />
+  <meta name="twitter:description" content="get paid by clients on bnb chain without showing them what you hold, then pay yourself a salary to your bank." />
+  <meta name="twitter:image" content="https://www.seedlesslabs.xyz/assets/og.png?v=20261016" />
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css" />
+  <style>
+    .pb-top .grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.05fr); gap:56px; align-items:center; }
+    .pb-status { display:inline-block; margin-top:28px; padding:12px 16px; border-radius:14px; background:var(--tint-sun); font-size:14px; }
+    .pb-sides { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; align-items:start; }
+    .pb-side > p { font-weight:600; font-size:14px; margin-bottom:12px; }
+    .pb-seen { border:1px solid var(--line); border-radius:22px; padding:22px; }
+    .pb-seen dl { display:grid; gap:16px; }
+    .pb-seen dt { font-size:13px; color:var(--slate); }
+    .pb-seen dd { font-weight:600; font-variant-numeric:tabular-nums; }
+    .pb-seen dd.no { color:var(--slate); font-weight:500; }
+    .pb-app { background:var(--night); color:#F5F7FA; border-radius:30px; padding:26px 20px 20px; }
+    .pb-app .t { font-size:14px; color:#9CA3AF; text-align:center; }
+    .pb-app .b { font-family:var(--display); font-weight:800; font-size:40px; letter-spacing:-.03em; text-align:center; margin-top:4px; font-variant-numeric:tabular-nums; }
+    .pb-app .pay { margin-top:20px; background:#171D2B; border-radius:16px; padding:14px 16px; }
+    .pb-app .pay b { display:block; font-size:15px; }
+    .pb-app .pay span, .pb-app .d { font-size:13px; color:#9CA3AF; }
+    .pb-app ul { list-style:none; margin-top:18px; display:grid; gap:14px; }
+    .pb-app li { display:flex; justify-content:space-between; gap:10px; font-size:14px; }
+    .pb-app li span:last-child { font-variant-numeric:tabular-nums; font-weight:600; }
+    .pb-note { font-size:13px; color:var(--slate); margin-top:12px; }
+    .pb-4 { grid-template-columns:repeat(4,1fr); }
+    .pb-table { width:100%; margin-top:44px; border-collapse:collapse; }
+    .pb-table th, .pb-table td { text-align:left; vertical-align:top; padding:18px 20px 18px 0; border-top:1px solid var(--line); }
+    .pb-table thead th { border-top:0; font-size:13px; color:var(--slate); font-weight:600; padding-block:0 12px; }
+    .pb-table tbody th { font-weight:600; width:24%; }
+    .pb-table td { color:var(--slate); }
+    @media (max-width:1000px){ .pb-top .grid { grid-template-columns:minmax(0,1fr); gap:40px; } .pb-4 { grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:560px){
+      .pb-sides, .pb-4 { grid-template-columns:minmax(0,1fr); }
+      .pb-table thead { display:none; }
+      .pb-table tr { display:block; border-top:1px solid var(--line); padding:18px 0; }
+      .pb-table th, .pb-table td, .pb-table tbody th { display:block; width:auto; border:0; padding:0; }
+      .pb-table td { margin-top:6px; }
+      .pb-table td::before { content:attr(data-l) ": "; color:var(--ink); }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="assets/logo.png" alt="" />seedless</a>
+      <div class="links">
+        <a href="/how-it-works">how it works</a>
+        <a href="/features">what you can do</a>
+        <a href="/fees">fees</a>
+        <a href="/faq">faq</a>
+        <a href="/services">services</a>
+        <a href="/developers">developers</a>
+      </div>
+      <a class="btn btn-night" href="/download">download</a>
+    </div>
+  </nav>
+
+  <main>
+  <section class="page-top pb-top">
+    <div class="wrap grid">
+      <div>
+        <h1 class="display h2">your client pays you. they don't see what you hold.</h1>
+        <p class="sub">a normal wallet address shows every client your balance and what the others pay. with a private balance, each client gets a one-time address, and the money lands where they can't look.</p>
+        <p class="pb-status">in testing. it isn't in the store version of seedless yet.</p>
+      </div>
+      <div>
+        <div class="pb-sides">
+          <div class="pb-side">
+            <p>what your client can look up</p>
+            <div class="pb-seen">
+              <dl>
+                <div><dt>address</dt><dd>0x041d…5d10</dd></div>
+                <div><dt>their payment</dt><dd>1,200 USDT</dd></div>
+                <div><dt>your balance</dt><dd class="no">not shown</dd></div>
+                <div><dt>your other clients</dt><dd class="no">not shown</dd></div>
+                <div><dt>your payday</dt><dd class="no">not shown</dd></div>
+              </dl>
+            </div>
+          </div>
+          <div class="pb-side">
+            <p>what you see</p>
+            <div class="pb-app">
+              <div class="t">private balance</div>
+              <div class="b">$3,480.00</div>
+              <div class="pay"><b>pay yourself a salary</b><span>₦300,000 at the end of each month</span></div>
+              <ul>
+                <li><span>payment in<br /><span class="d">28 dec</span></span><span>+$1,200.00</span></li>
+                <li><span>payment in<br /><span class="d">19 dec</span></span><span>+$850.00</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <p class="pb-note">example amounts, drawn for this page.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="wrap">
+      <h2 class="display h2">from a client's payment to your bank.</h2>
+      <div class="steps pb-4">
+        <div class="step"><h3>turn it on</h3><p>use the passkey that already opens your wallet. there's no new account and no seed phrase.</p></div>
+        <div class="step"><h3>share an address</h3><p>every payment gets a new bnb chain address. your client sends usdt the way they always do.</p></div>
+        <div class="step"><h3>hold it privately</h3><p>the money lands in a confidential balance on near. your clients can't see it.</p></div>
+        <div class="step"><h3>pay yourself</h3><p>pick an amount, a day and a bank. on payday you approve once, and naira goes to your account.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="display h2">who can still see what.</h2>
+      <p class="sub">this hides your balance from clients and the public. it does not make you anonymous, and matching times and amounts can still link payments.</p>
+      <table class="pb-table">
+        <thead><tr><th>who</th><th>can see</th><th>can't see</th></tr></thead>
+        <tbody>
+          <tr><th>your client</th><td data-l="can see">the payment they sent</td><td data-l="can't see">your balance, or what other clients pay</td></tr>
+          <tr><th>anyone online</th><td data-l="can see">the payment on bnb chain, and the payout on solana</td><td data-l="can't see">your balance in between</td></tr>
+          <tr><th>near's service</th><td data-l="can see">your private balance and the payments in and out</td><td data-l="can't see">your passkey</td></tr>
+          <tr><th>payout partner and bank</th><td data-l="can see">the payout and the account it goes to</td><td data-l="can't see">your private balance</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <h2 class="display h2">straight answers.</h2>
+      <div class="list">
+        <details open><summary>can seedless move my private balance?</summary><p>no. money only leaves on an approval from your own passkey. the app also checks each payout before asking: a different amount, receiver or token is refused.</p></details>
+        <details><summary>does my client need a new app?</summary><p>no. they send usdt on bnb chain to the address you give them.</p></details>
+        <details><summary>what if a payment doesn't go through?</summary><p>refunds are set to go back to your private balance, not to an address on chain.</p></details>
+        <details><summary>when can i use it?</summary><p>it's still being tested, so it's switched off in the store version. we'll turn it on after real payments have gone all the way to a bank.</p></details>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="fgrid">
+        <div>
+          <a class="brand" href="/"><img src="assets/logo.png" alt="" />seedless</a>
+          <p style="color:var(--slate);margin-top:12px;max-width:260px">the money app for people who get paid in dollars.</p>
+        </div>
+        <div><h4>product</h4><ul><li><a href="/how-it-works">how it works</a></li><li><a href="/features">what you can do</a></li><li><a href="/fees">fees</a></li><li><a href="/faq">faq</a></li><li><a href="/demo">demo</a></li><li><a href="/download">download</a></li></ul></div>
+        <div><h4>build</h4><ul><li><a href="/developers">developers</a></li><li><a href="/technical">how it's built</a></li><li><a href="https://github.com/seedless-labs" target="_blank" rel="noopener">github</a></li></ul></div>
+        <div><h4>legal</h4><ul><li><a href="/terms">terms</a></li><li><a href="/privacy">privacy</a></li><li><a href="/security">security</a></li></ul></div>
+      </div>
+      <div class="fine"><span>© 2026 Seedless Labs, Inc. &amp; Seedless Labs Limited</span><span>seedless is a financial technology app, not a bank.</span></div>
+    </div>
+  </footer>
+
+</body>
+</html>
